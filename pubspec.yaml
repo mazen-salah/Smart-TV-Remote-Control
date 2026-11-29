@@ -18,13 +18,13 @@ dependencies:
   http: ^1.2.1
   upnp2: ^3.0.12
   web_socket_channel: ^3.0.3
-  bonsoir: ^7.1.5
+  bonsoir: ^7.1.6
   wake_on_lan: ^4.0.0
   connectivity_plus: ^7.3.1
-  crypto: ^3.0.6
+  crypto: ^3.0.8
 
   # State management & DI
-  flutter_bloc: ^9.0.0
+  flutter_bloc: ^9.1.2
   equatable: ^3.0.0
   get_it: ^9.3.0
 
@@ -32,14 +32,14 @@ dependencies:
   shared_preferences: ^2.5.6
 
   # UX
-  flutter_svg: ^2.0.16
+  flutter_svg: ^2.5.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
   very_good_analysis: ^11.0.0
-  bloc_test: ^10.0.0
+  bloc_test: ^10.0.1
   mocktail: ^1.0.4
   flutter_launcher_icons: ^0.14.2
   flutter_native_splash: ^2.4.4
