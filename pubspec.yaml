@@ -33,6 +33,7 @@ dependencies:
 
   # UX
   flutter_svg: ^2.0.16
+  permission_handler: ^13.1.1
 
 dev_dependencies:
   flutter_test:
