@@ -72,5 +72,6 @@
   "forgetTv": "Olvidar este TV",
   "forgetTvConfirm": "¿Quitar {name} y su emparejamiento? Tendrás que permitir la app en el TV de nuevo.",
   "forget": "Olvidar",
-  "connectionFailed": "No se pudo conectar: {reason}"
+  "connectionFailed": "No se pudo conectar: {reason}",
+  "keyEnter": "Enter"
 }

@@ -8,12 +8,14 @@ class PrimaryKeys extends StatelessWidget {
     required this.onPower,
     required this.onToggleKeypad,
     required this.keypadShown,
+    required this.onEnter,
     super.key,
   });
 
   final VoidCallback onPower;
   final VoidCallback onToggleKeypad;
   final bool keypadShown;
+  final VoidCallback onEnter;
 
   @override
   Widget build(BuildContext context) {
@@ -74,6 +76,16 @@ class PrimaryKeys extends StatelessWidget {
               ),
               onPressed: onPower,
               tooltip: l.power,
+            ),
+            // Enter Button
+            IconButton(
+              icon: const Icon(
+                Icons.keyboard_return,
+                color: Colors.white70,
+                size: 30,
+              ),
+              onPressed: onEnter,
+              tooltip: l.keyEnter,
             ),
           ],
         ),

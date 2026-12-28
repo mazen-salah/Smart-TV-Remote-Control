@@ -72,5 +72,6 @@
   "forgetTv": "نسيان هذا التلفزيون",
   "forgetTvConfirm": "هل تريد إزالة {name} واقترانه؟ ستحتاج إلى السماح للتطبيق على التلفزيون مرة أخرى.",
   "forget": "نسيان",
-  "connectionFailed": "تعذر الاتصال: {reason}"
+  "connectionFailed": "تعذر الاتصال: {reason}",
+  "keyEnter": "أدخال"
 }

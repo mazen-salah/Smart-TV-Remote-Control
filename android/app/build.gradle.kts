@@ -27,7 +27,7 @@ android {
         }
     }
     namespace = "com.summationworks.smarttvremote"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -37,10 +37,10 @@ android {
 
     defaultConfig {
         applicationId = "com.summationworks.smarttvremote"
-        minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
-        versionCode = flutter.versionCode
-        versionName = flutter.versionName
+        minSdk = 24
+        targetSdk = 36
+        versionCode = 1
+        versionName = "1.0.0"
     }
 
     buildTypes {
@@ -69,4 +69,11 @@ kotlin {
 
 flutter {
     source = "../.."
+}
+dependencies {
+    implementation("com.google.mediapipe:tasks-vision:0.10.21")
+
+    implementation("androidx.camera:camera-core:1.4.1")
+    implementation("androidx.camera:camera-camera2:1.4.1")
+    implementation("androidx.camera:camera-lifecycle:1.4.1")
 }

@@ -514,6 +514,12 @@ abstract class AppLocalizations {
   /// **'Living-room TV'**
   String get manualNameHint;
 
+  /// No description provided for @keyEnter.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter'**
+  String get keyEnter;
+
   /// No description provided for @forgetTv.
   ///
   /// In en, this message translates to:
