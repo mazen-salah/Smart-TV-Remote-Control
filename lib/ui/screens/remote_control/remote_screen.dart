@@ -153,10 +153,10 @@ class _RemoteScreenState extends State<RemoteScreen> {
   }
 
   @override
-  void dispose() {
+  Future<void> dispose() async {
     _hudTimer?.cancel();
-    _gestureSub?.cancel();
-    _gestureService.stopDetection();
+    await _gestureSub?.cancel();
+    await _gestureService.stopDetection();
     super.dispose();
   }
 
