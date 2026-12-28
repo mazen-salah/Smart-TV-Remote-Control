@@ -83,6 +83,7 @@
   "unknown": "unknown",
   "manualIpHint": "192.168.1.42",
   "manualNameHint": "Living-room TV",
+  "keyEnter": "Enter",
   "@ipLabel": {
     "placeholders": {
       "host": {

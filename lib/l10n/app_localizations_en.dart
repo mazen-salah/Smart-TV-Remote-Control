@@ -226,6 +226,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get manualNameHint => 'Living-room TV';
 
   @override
+  String get keyEnter => 'Enter';
+
+  @override
   String get forgetTv => 'Forget this TV';
 
   @override
